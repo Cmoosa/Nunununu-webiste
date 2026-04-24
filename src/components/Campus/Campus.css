@@ -1,0 +1,54 @@
+.campus {
+    width: 90%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.gallery img {
+    width: 23%;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #FFF;
+    color: #212121;
+    border-radius: 30px;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    justify-content: center;
+}
+
+.btn img {
+    width: 20px;
+    margin-left: 10px;
+}
+
+.btn.dark-btn {
+    background: #212EA0;
+    color: #fff;
+}
+
+/* -------- media queries -------- */
+@media (max-width: 650px) {
+    .gallery {
+        flex-direction: wrap;
+    }
+
+    .gallery img {
+        width: 48%;
+        margin-bottom: 25px;
+    }
+}

@@ -1,0 +1,105 @@
+.contact {
+    margin: 80px auto;
+    max-width: 90%;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+}
+
+.contact-col {
+    flex-basis: 48%;
+    color: #676767;
+}
+
+.contact-col h3 {
+    color: #000F38;
+    font-weight: 500;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact-col h3 img {
+    width: 35px;
+    margin-left: 10px;
+}
+
+.contact-col p {
+    max-width: 450px;
+    list-style: 0.3;
+}
+
+.contact-col ul li {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.contact-col ul li img {
+    width: 25px;
+    margin-right: 10px;
+}
+
+.contact-col label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.contact-col input, .contact-col textarea {
+    display: block;
+    width: 100%;
+    background: #EBECFE;
+    padding: 15px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    outline: 0;
+    border: 0;
+    resize: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact-col button {
+    margin-top: 10px;
+}
+
+.contact-col span {
+    display: block;
+    margin: 20px 0;
+    color: #212121;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact .container {
+        flex-direction: column;
+    }
+
+    .contact-col {
+        flex-basis: 100%;
+        margin-bottom: 30px;
+    }
+
+    .contact-col h3 {
+        justify-content: center;
+    }
+}
+
+/* -------- media queries -------- */
+
+@media (max-width: 700px) {
+    .contact {
+        display: block;
+    }
+
+    .contact-col {
+        padding: 20px;
+    }
+
+    .contact-col h3 {
+        justify-content: center;
+    }
+}
